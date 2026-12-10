@@ -1,12 +1,8 @@
 # hello-clap-zig
 
-A minimal CLAP gain plugin written in Zig.
+A minimal CLAP gain plugin written in Zig using [clap-zig](https://github.com/szkkng/clap-zig).
 
-Setup:
-
-```bash
-nix develop
-```
+Requires Zig 0.17.x.
 
 Build & Install:
 
