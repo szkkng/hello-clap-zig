@@ -5,8 +5,8 @@
     .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .clap_zig = .{
-            .url = "git+https://github.com/szkkng/clap-zig.git#d1c94264b619aacf8c62655eacb9a8164668347c",
-            .hash = "clap_zig-0.0.0-R8InxDGqAADlZWlsZzRRygukIfbXjZgXSxfs5C1hbBV0",
+            .url = "git+https://github.com/szkkng/clap-zig?ref=zig-0.17.x#8d063d4383a0c595d5fdbad83a05a193c44c28f1",
+            .hash = "clap_zig-0.1.0-R8InxH6qAAB-oe5hPLOpvNdqPVQ1yi3ukWL1bxTjI1QE",
         },
     },
     .paths = .{
